@@ -1,13 +1,11 @@
-[Home](https://github.com/ewsdocker/debian-eclipse-php/wiki)  
+[Home](https://github.com/ewsdocker/debian-gimp/wiki)  
 ____  
-[Quick Start](https://github.com/ewsdocker/debian-eclipse-php/wiki/QuickStart)  
-[About Php 5.6](https://github.com/ewsdocker/debian-eclipse-php/wiki/Php-5.6)  
-[Eclipse for Php](https://github.com/ewsdocker/debian-eclipse-php/wiki/Eclipse)  
-[Command Line Interface](https://github.com/ewsdocker/debian-eclipse-php/wiki/CommandLineInterface)  
-[Docker Tags](https://github.com/ewsdocker/debian-eclipse-php/wiki/DockerTags)  
+[Quick Start](https://github.com/ewsdocker/debian-gimp/wiki/QuickStart)  
+[Command Line Interface](https://github.com/ewsdocker/debian-gimp/wiki/CommandLineInterface)  
+[Docker Tags](https://github.com/ewsdocker/debian-gimp/wiki/DockerTags)  
 ____  
-[GitHub Source](https://github.com/ewsdocker/debian-eclipse-php)  
-[Docker Image](https://hub.docker.com/r/ewsdocker/debian-eclipse-php/)  
+[GitHub Source](https://github.com/ewsdocker/debian-gimp)  
+[Docker Image](https://hub.docker.com/r/ewsdocker/debian-gimp/)  
 ____  
-[GPL v. 3 License](https://github.com/ewsdocker/debian-eclipse-php/wiki/License)  
+[GPL v. 3 License](https://github.com/ewsdocker/debian-gimp/wiki/License)  
 

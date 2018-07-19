@@ -44,33 +44,29 @@ The following <b>Docker</b> command will install <b>ewsdocker/debain-gimp</b> an
 ____  
 
 #### Starting the ewsdocker/debian-gimp container  
-<ul>  
+
 Following the installation, an application desktop file will be installed in the <b>~/.local/share/applications</b> folder on the docker host, and a link to execute the <b>Docker</b> run statement in the <i>Graphics</i> desktop menu catagory.  
 
-<br>  
+Also, the container can be started manually by running the <b>debian-gimp docker run</b> file (<i>debian-gimp-0.0.2</i>) in the <b>~/.local/bin</b> folder:  
 
-Also, the container can be started manually by running the <b>debian-gimp docker run</b> file (<i>debian-gimp-0.0.2</i>) in the <b>~/.local/bin</b> folder:
+    ~/.local/bin/debian-gimp-0.0.2  
 
-    ~/.local/bin/debian-gimp-0.0.2
+The file contains a <b>bash</b> command script:  
 
-The file contains a <b>bash</b> command script:
-
-    docker run -e DISPLAY=unix${DISPLAY} \
-               -v /tmp/.X11-unix:/tmp/.X11-unix \
-               -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
-               -v /etc/localtime:/etc/localtime:ro \
-               -v ${HOME}/.config/docker/debian-gimp:/root \
-               -v ${HOME}/Pictures:/pictures \
-               -v ${HOME}/workspace:/workspace \
-               -v /media/sf_Stories:/artwork \
-               --name=debian-gimp-0.0.2 \
+    docker run -e DISPLAY=unix${DISPLAY} \  
+               -v /tmp/.X11-unix:/tmp/.X11-unix \  
+               -v ${HOME}/.Xauthority:${HOME}/.Xauthority \  
+               -v /etc/localtime:/etc/localtime:ro \  
+               -v ${HOME}/.config/docker/debian-gimp:/root \  
+               -v ${HOME}/Pictures:/pictures \  
+               -v ${HOME}/workspace:/workspace \  
+               -v /media/sf_Stories:/artwork \  
+               --name=debian-gimp-0.0.2 \  
            ewsdocker/debian-gimp:0.0.2  
 
-The default location of this file is <b>~/.local/bin/debian-gimp-0.0.2</b>. It should be modified to personalize the final volumes: <i>/pictures</i>, <i>/workspace</i> and <i>/artwork</i>.
+The default location of this file is <b>~/.local/bin/debian-gimp-0.0.2</b>. It should be modified to personalize the final volumes: <i>/pictures</i>, <i>/workspace</i> and <i>/artwork</i>.  
 
-</ul>  
-
-____  
+ ____  
 
 ### Displaying the container _version_ information.
 <ul>  

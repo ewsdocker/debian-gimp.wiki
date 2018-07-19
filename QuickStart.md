@@ -47,7 +47,8 @@ ____
 <ul>  
 Following the installation, an application desktop file will be installed in the <b>~/.local/share/applications</b> folder on the docker host, and a link to execute the <b>Docker</b> run statement in the <i>Graphics</i> desktop menu catagory.  
 
-The container can be started by running the <b>debian-gimp docker run</b> file (<i>debian-gimp-0.0.2</i>) in the <b>~/.local/bin</b> folder:
+
+Also, the container can be started manually by running the <b>debian-gimp docker run</b> file (<i>debian-gimp-0.0.2</i>) in the <b>~/.local/bin</b> folder:
 
     ~/.local/bin/debian-gimp-0.0.2
 

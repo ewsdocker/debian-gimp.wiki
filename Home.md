@@ -1,4 +1,4 @@
-## ewsdocker/debian-gimp
+### ewsdocker/debian-gimp
 
 **Gimp in a Debian image.**  
 
@@ -44,7 +44,7 @@ ____
       <th>9.5.0</th>
     </tr>
     <tr>
-      <td colspan=3>&nbsp;</td>
+      <td colspan=4>&nbsp;</td>
     </tr>
   </tbody>
 </table>  

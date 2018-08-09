@@ -21,24 +21,27 @@ ____
 <table>
   <thead>
     <tr>
-      <th>Release</th>
-      <th>Label</th>
-      <th>Version</th>
+      <th>Docker Tag</th>
+      <th>Git Version</th>
+      <th>Gimp Version</th>
+      <th>debian-base-gui</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td colspan=3>&nbsp;</td>
+      <td colspan=4>&nbsp;</td>
     </tr>
     <tr>
-      <td><b>0.0.2</b></td>
-      <td>0.0.2</td>
-      <td>0.0.2</td>
+      <th><b>edge</b></th>
+      <th>9.5.4</th>
+      <th>2.8</th>
+      <th>9.5.1</th>
     </tr>
     <tr>
-      <td><b>Latest</b></td>
-      <td>latest</td>
-      <td>0.0.2</td>
+      <th><b>9.5.3</b></th>
+      <th>9.5.3</th>
+      <th>2.8</th>
+      <th>9.5.0</th>
     </tr>
     <tr>
       <td colspan=3>&nbsp;</td>
@@ -46,17 +49,10 @@ ____
   </tbody>
 </table>  
 
-**docker pull** will pull the **latest** image by default.  
-
-The Docker **edge** tag is based on the GitHub **master** source, which is the development version, and is most likely **unstable**.  
-
-Other Docker versions (or tags) can be selected on the Docker [Tags](https://hub.docker.com/r/ewsdocker/debian-gimp/tags/) page.  
-
-Details of the meaning of the docker tags, and what the image contains, are available at the [Docker Tags](https://github.com/ewsdocker/debian-gimp/wiki/DockerTags) **Wiki** page.  
 ____  
-## Overview  
+**Overview**  
 
-__ewsdocker/debian-gimp__ is built upon [ewsdocker/debian-base-gui](https://github.com/ewsdocker/debian-base-gui/wiki) and provides the current **Gimp** in a Docker image.  
+**ewsdocker/debian-gimp** is built upon [ewsdocker/debian-base-gui](https://github.com/ewsdocker/debian-base-gui/wiki) and provides the current **Gimp** in a Docker image.  
 ____  
 
 [NEXT&nbsp;&nbsp;==>  Quick Start](https://github.com/ewsdocker/debian-gimp/wiki/QuickStart)  

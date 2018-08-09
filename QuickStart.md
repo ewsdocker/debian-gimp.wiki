@@ -1,4 +1,4 @@
-### Quick Start
+**Quick Start**
 
 The information on this page has been designed to get the **ewsdocker/debian-gimp** container built as quickly as possible.  
 
@@ -10,8 +10,7 @@ The following scripts will download the selected **ewsdocker/debian-gimp** image
 
 The _default_ values will install all directories and contents in the **docker host** user's home directory. Refer to [Mapping docker host resources to the docker container](https://github.com/ewsdocker/debian-gimp/wiki/QuickStart#mapping), below.  
 
-<dl>
- <dt>ewsdocker/debian-gimp:9.5.3</dt><dd>
+**ewsdocker/debian-gimp:9.5.3**
   
     docker run --rm \
                -v ${HOME}/bin:/userbin \
@@ -22,9 +21,6 @@ The _default_ values will install all directories and contents in the **docker h
                --name=debian-gimp-9.5.3 \
            ewsdocker/debian-gimp:9.5.3 lms-setup  
 
-  </dd>
- </dt>
-</dl>
 
 Assuming the values shown above, the following table shows the mapping of the _docker host directories_ to the corresponding _container volumes_:
 
@@ -68,7 +64,7 @@ The following table shows the setting of container value(s):
  <tbody>
   <tr>
    <td>LMS_BASE</td>
-   <td>set to same value as /usrlocal<br>&nbsp;&nbsp;(used only for **lms-setup**)</td>
+   <td>set to same value as /usrlocal<br>&nbsp;&nbsp;(used only for <b>lms-setup</b>)</td>
   </tr>
  </tbody>
 </table>
@@ -76,22 +72,19 @@ The following table shows the setting of container value(s):
 
 ____  
 
-**Running the installed scripts**
+**Running the installed scripts**  
 
-After running the above command script, and using the settings indicated, the docker host directories, mapped as shown in the above tables, will be configured as follows:
-<ol>
- <li>the executable scripts have been copied to **~/bin**;</li>
- <li>the application desktop file(s) have been copied to **~/.local/share/applications**, and are availablie in any _task bar_ menu;</li>
- <li>the associated **debian-gimp-"version"** executable script (shown below) will be found in **~/.local/bin**, and _should_ be customized with proper local volume names;</li>
-</ol> 
+After running the above command script, and using the settings indicated, the docker host directories, mapped as shown in the above tables, will be configured as follows:  
+
+ - the executable scripts have been copied to **~/bin**;  
+ - the application desktop file(s) have been copied to **~/.local/share/applications**, and are availablie in any _task bar_ menu;  
+ - the associated **debian-gimp-"version"** executable script (shown below) will be found in **~/.local/bin**, and _should_ be customized with proper local volume names;   
 
 ____  
 
 **Executable scripts**  
 
-
-<dl>
- <dt>ewsdocker/debian-gimp:9.5.3</dt><dd>
+**ewsdocker/debian-gimp:9.5.3**
   
     docker run -e DISPLAY=unix${DISPLAY} \
                -v /tmp/.X11-unix:/tmp/.X11-unix \
@@ -103,10 +96,6 @@ ____
                -v ${HOME}/.config/docker/debian-gimp-9.5.3:/root \
                --name=debian-gimp-9.5.3 \
            ewsdocker/debian-gimp:9.5.3  
-
-  </dd>
- </dt>
-</dl>
 
 ____  
 <a name="mapping"></a>  
@@ -123,34 +112,34 @@ If a listed **Docker container** volume is not provided, it will default to an i
 <table>
  <tbody>
   <tr>
-    <td>**/workspace**</td>
+    <td><b>/workspace</b></td>
     <td>
-      Maps the **/workspace** directory on the docker _container_ to the user-defined **workspace** directory on the docker _host_.
+      Maps the <b>/workspace</b> directory on the docker <i>container</i> to the user-defined <b>workspace</b> directory on the docker <i>host</i>.
     </td>
   </tr>
   <tr>
     <td colspan=2>
       For example,
       <br><br>
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**-v ${HOME}/workspace:/workspace**
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v ${HOME}/workspace:/workspace</b>
       <br><br>
-      will map the **/workspace** directory on the docker _container_ to the user's **~/workspace** directory on the docker _host_.
+      will map the <b>/workspace</b> directory on the docker <i>container</i> to the user's <b>~/workspace</b> directory on the docker <i>host</i>.
     </td>
   </tr>
   <tr><td colspan=2>&nbsp;</td></tr>
   <tr>
-    <td >**/userbin**</td>
+    <td ><b>/userbin</b></td>
     <td>
-      Maps the **/userbin** directory on the docker _container_ to the user's **~/bin** directory on the docker _host_.
+      Maps the <b>/userbin</b> directory on the docker <i>container</i> to the user's <b>~/bin</b> directory on the docker <i>host</i>.
     </td>
   </tr>
   <tr>
     <td colspan=2>
       For example,
       <br><br>
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**-v ${HOME}/bin:/userbin**
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v ${HOME}/bin:/userbin</b>
       <br><br>
-      will map the **/userbin** directory on the docker _container_ to the user's **~/bin** directory on the docker _host_.
+      will map the <b>/userbin</b> directory on the docker <i>container</i> to the user's <b>~/bin</b> directory on the docker <i>host</i>.
     </td>
   </tr>
  </tbody>

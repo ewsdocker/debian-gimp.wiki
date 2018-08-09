@@ -1,5 +1,6 @@
 **Docker Tags**  
 ____  
+
 The following table shows the relationship between the **Docker Tag** name, **Git Tag** name, **Gimp Version**, and **debian-base-gui** version:  
 
 <table>

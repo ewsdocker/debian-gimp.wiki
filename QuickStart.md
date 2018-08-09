@@ -147,6 +147,7 @@ If a listed **Docker container** volume is not provided, it will default to an i
 </ul>  
 
 ____  
+
 **Persistence**  
 
 In order to persist the Eclipse application state, a location on the docker _host_ must be provided to store the necessary information.  This can be accomplished with the following volume option in the run command:

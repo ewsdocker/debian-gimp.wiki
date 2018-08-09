@@ -2,6 +2,7 @@
 
 **Gimp in a Debian image.**  
 
+
 <table>
   <tr>
     <th>NOTE</th>

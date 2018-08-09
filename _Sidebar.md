@@ -4,6 +4,7 @@ ____
 [Command-line Interface](https://github.com/ewsdocker/debian-gimp/wiki/CommandLineInterface)  
 [Docker Tags](https://github.com/ewsdocker/debian-gimp/wiki/DockerTags)  
 ____  
+
 [GitHub Source](https://github.com/ewsdocker/debian-gimp)  
 [Docker Image](https://hub.docker.com/r/ewsdocker/debian-gimp/)  
 ____  

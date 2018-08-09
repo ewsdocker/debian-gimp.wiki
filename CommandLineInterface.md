@@ -8,6 +8,7 @@ If a need arises for a command-line interface, the following steps should work:
 
     docker exec -it debian-gimp-9.5.3 /bin/bash  
 
+
   - When the startup has completed, a command prompt (**#**) will be presented.  
   - The default user is **root**, and the default directory will be **/root** (which should have been re-mapped to a docker _host_ folder by the docker _run_ command).  
   -  To exit the command-line interface, type **exit** at the command prompt.  
@@ -21,4 +22,5 @@ The changes made to a running container are volatile, to say the least.  They wi
 Performing a **docker commit** command on the running container will save the container configuration in a new docker image.  Refer to the [Docker Commit - Commit a container](https://docs.docker.com/engine/reference/commandline/commit/#commit-a-container) example at [Docker Docs](https://docs.docker.com/).
 
 ____  
+
 [Quick Start&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/ewsdocker/debian-gimp/wiki/QuickStart)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  Docker Tags](https://github.com/ewsdocker/debian-gimp/wiki/DockerTags)  

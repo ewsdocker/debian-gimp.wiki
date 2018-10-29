@@ -22,36 +22,46 @@ ____
 <table border=1>
   <thead>
     <tr>
-      <th>Docker Tag</th>
-      <th>Git Version</th>
-      <th>Gimp Version</th>
-      <th>debian-base-gui</th>
+      <th>&nbsp;Docker Tag&nbsp;</th>
+      <th>&nbsp;Git Tag&nbsp;</th>
+      <th>&nbsp;Gimp&nbsp;</th>
+      <th>&nbsp;debian-kaptain&nbsp;</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td colspan=4>&nbsp;</td>
     </tr>
+      <th><b>latest</b></th>
+      <th>9.5.4</th>
+      <th>2.8</th>
+      <th>9.5.4</th>
+    </tr>
     <tr>
       <th><b>9.5.4</b></th>
       <th>9.5.4</th>
       <th>2.8</th>
-      <th>9.5.6</th>
+      <th>9.5.4</th>
+    </tr>
+    <tr>
+      <td colspan=4>&nbsp;</td>
     </tr>
     <tr>
       <th><b>edge</b></th>
       <th>9.5.5</th>
       <th>2.8</th>
-      <th>9.5.6</th>
+      <th>9.5.4</th>
     </tr>
-    <tr><td colspan=4>&nbsp;</td></tr>
+    <tr>
+      <td colspan=4>&nbsp;</td>
+    </tr>
   </tbody>
 </table>  
 
 ____  
 **Overview**  
 
-**ewsdocker/debian-gimp** is built upon [ewsdocker/debian-base-gui](https://github.com/ewsdocker/debian-base-gui/wiki) and provides the current **Gimp** in a Docker image.  
+**ewsdocker/debian-gimp** is built upon [ewsdocker/debian-kaptain](https://github.com/ewsdocker/debian-kaptain/wiki), which is built upon [ewsdocker/debian-base-gui](https://github.com/ewsdocker/debian-base-gui/wiki), and provides the current **Gimp** in a Docker image.  
 ____  
 
 [NEXT&nbsp;&nbsp;==>  Quick Start](https://github.com/ewsdocker/debian-gimp/wiki/QuickStart)  

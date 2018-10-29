@@ -6,7 +6,7 @@ If a need arises for a command-line interface, the following steps should work:
   - After the GUI interface is presented, return to the docker _host_ console (where the container was started) and enter the following docker _exec_ command (substitute the name assigned to the container in the **docker run** command for **gimp** below:  
 
 
-    docker exec -it debian-gimp-9.5.3 /bin/bash  
+    docker exec -it debian-gimp-9.5.4 /bin/bash  
 
 
   - When the startup has completed, a command prompt (**#**) will be presented.  

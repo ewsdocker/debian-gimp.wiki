@@ -1,4 +1,4 @@
-### ewsdocker/debian-gimp
+### ewsdocker/debian-gimp:9.5.4
 
 **Gimp in a Debian image.**  
 
@@ -19,7 +19,7 @@ ____
 
 **Docker Tags.**  
 
-<table>
+<table border=1>
   <thead>
     <tr>
       <th>Docker Tag</th>
@@ -33,20 +33,18 @@ ____
       <td colspan=4>&nbsp;</td>
     </tr>
     <tr>
-      <th><b>edge</b></th>
+      <th><b>9.5.4</b></th>
       <th>9.5.4</th>
       <th>2.8</th>
-      <th>9.5.1</th>
+      <th>9.5.6</th>
     </tr>
     <tr>
-      <th><b>9.5.3</b></th>
-      <th>9.5.3</th>
+      <th><b>edge</b></th>
+      <th>9.5.5</th>
       <th>2.8</th>
-      <th>9.5.0</th>
+      <th>9.5.6</th>
     </tr>
-    <tr>
-      <td colspan=4>&nbsp;</td>
-    </tr>
+    <tr><td colspan=4>&nbsp;</td></tr>
   </tbody>
 </table>  
 

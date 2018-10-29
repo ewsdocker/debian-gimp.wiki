@@ -3,7 +3,7 @@ ____
 
 The following table shows the relationship between the **Docker Tag** name, **Git Tag** name, **Gimp Version**, and **debian-base-gui** version:  
 
-<table>
+<table border=1>
   <thead>
     <tr>
       <th>Docker Tag</th>
@@ -17,10 +17,16 @@ The following table shows the relationship between the **Docker Tag** name, **Gi
       <td colspan=4>&nbsp;</td>
     </tr>
     <tr>
-      <th><b>edge</b></th>
+      <th><b>9.5.4</b></th>
       <th>9.5.4</th>
       <th>2.8</th>
-      <th>9.5.1</th>
+      <th>9.5.6</th>
+    </tr>
+    <tr>
+      <th><b>edge</b></th>
+      <th>9.5.5</th>
+      <th>2.8</th>
+      <th>9.5.6</th>
     </tr>
     <tr>
       <td colspan=4>&nbsp;</td>
@@ -29,7 +35,7 @@ The following table shows the relationship between the **Docker Tag** name, **Gi
       <th><b>9.5.3</b></th>
       <th>9.5.3</th>
       <th>2.8</th>
-      <th>9.5.0</th>
+      <th>9.5.3</th>
     </tr>
     <tr>
       <th><b>0.0.2</b></th>

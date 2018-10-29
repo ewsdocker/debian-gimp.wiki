@@ -10,16 +10,30 @@ The following scripts will download the selected **ewsdocker/debian-gimp** image
 
 The _default_ values will install all directories and contents in the **docker host** user's home directory. Refer to [Mapping docker host resources to the docker container](https://github.com/ewsdocker/debian-gimp/wiki/QuickStart#mapping), below.  
 
-**ewsdocker/debian-gimp:9.5.3**
+**ewsdocker/debian-gimp:latest**  
+  
+    docker run --rm \
+               -v ${HOME}/bin:/userbin \
+               -v ${HOME}/.local:/usrlocal \
+               -e LMS_BASE="${HOME}/.local" \
+               -e LMSBUILD_VERSION="latest"\
+               -v ${HOME}/.config/docker:/conf \
+               -v ${HOME}/.config/docker/debian-gimp-latest:/root \
+               --name=debian-gimp-latest \
+       ewsdocker/debian-gimp lms-setup  
+
+____  
+
+**ewsdocker/debian-gimp:9.5.4**
   
     docker run --rm \
                -v ${HOME}/bin:/userbin \
                -v ${HOME}/.local:/usrlocal \
                -e LMS_BASE="${HOME}/.local" \
                -v ${HOME}/.config/docker:/conf \
-               -v ${HOME}/.config/docker/debian-gimp-9.5.3:/root \
-               --name=debian-gimp-9.5.3 \
-           ewsdocker/debian-gimp:9.5.3 lms-setup  
+               -v ${HOME}/.config/docker/debian-gimp-9.5.4:/root \
+               --name=debian-gimp-9.5.4 \
+           ewsdocker/debian-gimp:9.5.4 lms-setup  
 
 
 Assuming the values shown above, the following table shows the mapping of the _docker host directories_ to the corresponding _container volumes_:
@@ -47,7 +61,7 @@ Assuming the values shown above, the following table shows the mapping of the _d
   </tr>
   <tr>
    <td>/root</td>
-   <td>~/.config/docker/debian-gimp-9.5.3
+   <td>~/.config/docker/debian-gimp-9.5.4
   </tr>
  </tbody>
 </table>
@@ -82,9 +96,24 @@ After running the above command script, and using the settings indicated, the do
 
 ____  
 
-**Executable scripts**  
+**Execution scripts**  
 
-**ewsdocker/debian-gimp:9.5.3**
+**ewsdocker/debian-gimp**  
+
+    docker run -e DISPLAY=unix${DISPLAY} \
+               -v /tmp/.X11-unix:/tmp/.X11-unix \
+               -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
+               -v /etc/localtime:/etc/localtime:ro \
+               -v ${HOME}/Pictures:/pictures \
+               -v ${HOME}/Artwork:/artwork \
+               -v ${HOME}/workspace-gimp:/workspace \
+               -v ${HOME}/.config/docker/debian-gimp-latest:/root \
+               --name=debian-gimp-latest \
+           ewsdocker/debian-gimp
+
+_____  
+
+**ewsdocker/debian-gimp:9.5.4**
   
     docker run -e DISPLAY=unix${DISPLAY} \
                -v /tmp/.X11-unix:/tmp/.X11-unix \
@@ -92,10 +121,10 @@ ____
                -v /etc/localtime:/etc/localtime:ro \
                -v ${HOME}/Pictures:/pictures \
                -v ${HOME}/Artwork:/artwork \
-               -v ${HOME}/workspace-gimp-9.5.3:/workspace \
-               -v ${HOME}/.config/docker/debian-gimp-9.5.3:/root \
-               --name=debian-gimp-9.5.3 \
-           ewsdocker/debian-gimp:9.5.3  
+               -v ${HOME}/workspace/debian/gimp/9.5.4:/workspace \
+               -v ${HOME}/.config/docker/debian-gimp-9.5.4:/root \
+               --name=debian-gimp-9.5.4 \
+           ewsdocker/debian-gimp:9.5.4  
 
 ____  
 <a name="mapping"></a>  

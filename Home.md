@@ -32,12 +32,13 @@ ____
     <tr>
       <td colspan=4>&nbsp;</td>
     </tr>
+    <tr>
       <th><b>latest</b></th>
       <th>9.5.9</th>
       <th>2.8</th>
       <th>9.5.4-gtk3</th>
     </tr>
-    </tr>
+    <tr>
       <th><b>9.5.9</b></th>
       <th>9.5.9</th>
       <th>2.8</th>

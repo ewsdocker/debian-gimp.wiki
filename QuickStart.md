@@ -24,16 +24,16 @@ The _default_ values will install all directories and contents in the **docker h
 
 ____  
 
-**ewsdocker/debian-gimp:9.5.4**
+**ewsdocker/debian-gimp:9.5.9**
   
     docker run --rm \
                -v ${HOME}/bin:/userbin \
                -v ${HOME}/.local:/usrlocal \
                -e LMS_BASE="${HOME}/.local" \
                -v ${HOME}/.config/docker:/conf \
-               -v ${HOME}/.config/docker/debian-gimp-9.5.4:/root \
-               --name=debian-gimp-9.5.4 \
-           ewsdocker/debian-gimp:9.5.4 lms-setup  
+               -v ${HOME}/.config/docker/debian-gimp-9.5.9:/root \
+               --name=debian-gimp-9.5.9 \
+           ewsdocker/debian-gimp:9.5.9 lms-setup  
 
 
 Assuming the values shown above, the following table shows the mapping of the _docker host directories_ to the corresponding _container volumes_:
@@ -61,7 +61,7 @@ Assuming the values shown above, the following table shows the mapping of the _d
   </tr>
   <tr>
    <td>/root</td>
-   <td>~/.config/docker/debian-gimp-9.5.4
+   <td>~/.config/docker/debian-gimp-9.5.9
   </tr>
  </tbody>
 </table>
@@ -113,7 +113,7 @@ ____
 
 _____  
 
-**ewsdocker/debian-gimp:9.5.4**
+**ewsdocker/debian-gimp:9.5.9**
   
     docker run -e DISPLAY=unix${DISPLAY} \
                -v /tmp/.X11-unix:/tmp/.X11-unix \
@@ -121,10 +121,10 @@ _____
                -v /etc/localtime:/etc/localtime:ro \
                -v ${HOME}/Pictures:/pictures \
                -v ${HOME}/Artwork:/artwork \
-               -v ${HOME}/workspace/debian/gimp/9.5.4:/workspace \
-               -v ${HOME}/.config/docker/debian-gimp-9.5.4:/root \
-               --name=debian-gimp-9.5.4 \
-           ewsdocker/debian-gimp:9.5.4  
+               -v ${HOME}/workspace/debian/gimp/9.5.9:/workspace \
+               -v ${HOME}/.config/docker/debian-gimp-9.5.9:/root \
+               --name=debian-gimp-9.5.9 \
+           ewsdocker/debian-gimp:9.5.9  
 
 ____  
 <a name="mapping"></a>  

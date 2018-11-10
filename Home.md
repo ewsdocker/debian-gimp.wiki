@@ -1,4 +1,4 @@
-### ewsdocker/debian-gimp:9.5.4
+### ewsdocker/debian-gimp:9.5.9
 
 **Gimp in a Debian image.**  
 
@@ -23,7 +23,7 @@ ____
   <thead>
     <tr>
       <th>&nbsp;Docker Tag&nbsp;</th>
-      <th>&nbsp;Git Tag&nbsp;</th>
+      <th>&nbsp;Git Version&nbsp;</th>
       <th>&nbsp;Gimp&nbsp;</th>
       <th>&nbsp;debian-kaptain&nbsp;</th>
     </tr>
@@ -33,24 +33,24 @@ ____
       <td colspan=4>&nbsp;</td>
     </tr>
       <th><b>latest</b></th>
-      <th>9.5.4</th>
+      <th>9.5.9</th>
       <th>2.8</th>
-      <th>9.5.4</th>
+      <th>9.5.4-gtk3</th>
     </tr>
-    <tr>
-      <th><b>9.5.4</b></th>
-      <th>9.5.4</th>
+    </tr>
+      <th><b>9.5.9</b></th>
+      <th>9.5.9</th>
       <th>2.8</th>
-      <th>9.5.4</th>
+      <th>9.5.4-gtk3</th>
     </tr>
     <tr>
       <td colspan=4>&nbsp;</td>
     </tr>
     <tr>
       <th><b>edge</b></th>
-      <th>9.5.5</th>
+      <th>9.5.10</th>
       <th>2.8</th>
-      <th>9.5.4</th>
+      <th>9.5.4-gtk3</th>
     </tr>
     <tr>
       <td colspan=4>&nbsp;</td>

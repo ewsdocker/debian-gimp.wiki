@@ -9,37 +9,51 @@ The following table shows the relationship between the **Docker Tag** name, **Gi
   <thead>
     <tr>
       <th>&nbsp;Docker Tag&nbsp;</th>
-      <th>&nbsp;Git Tag&nbsp;</th>
+      <th>&nbsp;Git Version&nbsp;</th>
       <th>&nbsp;Gimp&nbsp;</th>
       <th>&nbsp;debian-kaptain&nbsp;</th>
       <th>&nbsp;debian-base-gui&nbsp;</th>
     </tr>
   </thead>
   <tbody>
-    <tr><td colspan=5>&nbsp;</td></tr>
+    <tr><th colspan=5><br>Newest Version</th></tr>
     <tr>
       <th><b>latest</b></th>
-      <th>9.5.4</th>
+      <th>9.5.9</th>
       <th>2.8</th>
-      <th>9.5.4</th>
-      <th>9.5.6</th>
+      <th>9.5.4-gtk3</th>
+      <th>n/a</th>
+    </tr>
+    <tr>
+      <th><b>9.5.9</b></th>
+      <th>9.5.9</th>
+      <th>2.8</th>
+      <th>9.5.4-gtk3</th>
+      <th>n/a</th>
+    </tr>
+    <tr><th colspan=5><br>Edge Development</th></tr>
+    <tr>
+      <th><b>edge</b></th>
+      <th>9.5.10</th>
+      <th>2.8</th>
+      <th>9.5.4-gtk3</th>
+      <th>n/a</th>
+    </tr>
+    <tr><th colspan=5><br>History</th></tr>
+    <tr>
+      <th><b>9.5.9</b></th>
+      <th>9.5.9</th>
+      <th>2.8</th>
+      <th>9.5.4-gtk3</th>
+      <th>n/a</th>
     </tr>
     <tr>
       <th><b>9.5.4</b></th>
       <th>9.5.4</th>
       <th>2.8</th>
-      <th>9.5.4</th>
+      <th>n/a</th>
       <th>9.5.6</th>
     </tr>
-    <tr><td colspan=5>&nbsp;</td></tr>
-    <tr>
-      <th><b>edge</b></th>
-      <th>9.5.5</th>
-      <th>2.8</th>
-      <th>9.5.4</th>
-      <th>9.5.6</th>
-    </tr>
-    <tr><td colspan=5>&nbsp;</td></tr>
     <tr>
       <th><b>9.5.3</b></th>
       <th>9.5.3</th>

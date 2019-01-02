@@ -1,6 +1,6 @@
-### ewsdocker/debian-gimp:9.5.9
+### ewsdocker/debian-gimp:9.6.0
 
-**Gimp in a Debian image.**  
+**Gimp in a Docker image.**  
 
 
 <table>
@@ -34,24 +34,24 @@ ____
     </tr>
     <tr>
       <th><b>latest</b></th>
-      <th>9.5.9</th>
+      <th>9.6.0</th>
       <th>2.8</th>
-      <th>9.5.4-gtk3</th>
+      <th>9.6.0-gtk3</th>
     </tr>
     <tr>
-      <th><b>9.5.9</b></th>
-      <th>9.5.9</th>
+      <th><b>9.6.0</b></th>
+      <th>9.6.0</th>
       <th>2.8</th>
-      <th>9.5.4-gtk3</th>
+      <th>9.6.0-gtk3</th>
     </tr>
     <tr>
       <td colspan=4>&nbsp;</td>
     </tr>
     <tr>
       <th><b>edge</b></th>
-      <th>9.5.10</th>
+      <th>9.6.1</th>
       <th>2.8</th>
-      <th>9.5.4-gtk3</th>
+      <th>9.6.0-gtk3</th>
     </tr>
     <tr>
       <td colspan=4>&nbsp;</td>
